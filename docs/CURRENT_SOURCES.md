@@ -2,25 +2,28 @@
 
 Every version-sensitive implementation decision below was checked against a primary source
 (official docs, official registry, or the live event page) on the access date shown, not from
-memory. Access date for all entries: **2026-07-21**, from within this build session.
+memory. Runtime/package entries were checked **2026-07-21**. Hackathon
+rules were re-checked in an authenticated browser on **2026-07-29**.
 
 ## Hackathon rules (live, re-checked)
 
-| Item                | Finding                                                                                                                                    | Source                                          |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------- |
-| Event window        | August 1–25, 2026                                                                                                                          | https://ai-builders-hackathon-2026.devpost.com/ |
-| Submission deadline | Not explicitly published on the page as of access date; only the Aug 1–25 window is stated                                                 | https://ai-builders-hackathon-2026.devpost.com/ |
-| Eligibility         | **Students only** — individual developers/designers/founders/enthusiasts; companies and professional organizations are explicitly excluded | https://ai-builders-hackathon-2026.devpost.com/ |
-| Demo video limit    | Up to 5 minutes                                                                                                                            | https://ai-builders-hackathon-2026.devpost.com/ |
-| Deck limit          | Up to 10 slides                                                                                                                            | https://ai-builders-hackathon-2026.devpost.com/ |
-| Judging weights     | Innovation 20% · Technical Implementation 25% · Problem/Impact 25% · UX 15% · Demo 15%                                                     | https://ai-builders-hackathon-2026.devpost.com/ |
+| Item                 | Finding                                                                                                                               | Source                                               |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| Overview schedule    | “Submissions open soon”; August 10–25, 2026                                                                                           | https://ai-builders-hackathon-2026.devpost.com/      |
+| Rules schedule       | Registration opens June 16; hackathon begins August 21; submission deadline August 25; participants have five days                    | https://ai-builders-hackathon-2026.devpost.com/rules |
+| Overview eligibility | Above local age of majority; students only; companies/professional organizations excluded; listed country/territory exceptions        | https://ai-builders-hackathon-2026.devpost.com/      |
+| Rules eligibility    | Worldwide; students/recent graduates, developers, AI/ML practitioners, designers, founders, open-source contributors, and enthusiasts | https://ai-builders-hackathon-2026.devpost.com/rules |
+| Build-period rule    | “All submissions must be created during the hackathon period”                                                                         | https://ai-builders-hackathon-2026.devpost.com/rules |
+| Demo video limit     | Up to 5 minutes; Rules recommends 3–5 minutes                                                                                         | Both live pages                                      |
+| Deck limit           | Up to 10 slides                                                                                                                       | https://ai-builders-hackathon-2026.devpost.com/      |
+| Judging weights      | Innovation 20% · Technical Implementation 25% · Problem/Impact 25% · UX 15% · Demo 15%                                                | https://ai-builders-hackathon-2026.devpost.com/      |
 
-**Decision and disclosure:** AGENTS.md's summary of these rules matched the live page on the
-access date above, with one addition worth flagging explicitly: **eligibility is students only**.
-This repository does not alter, assume, or represent the human entrant's eligibility one way or
-the other — per AGENTS.md's human-approval boundary, only the entrant may confirm their own
-eligibility before any submission. The event window (Aug 1–25, 2026) also has not opened yet as
-of this build (2026-07-21), so no submission has been or could be made.
+**Decision and disclosure:** the overview and Rules page conflict on both
+start date and eligibility. The build-period rule is unambiguous on the live
+Rules page, however, and this repository's implementation commit predates
+both August start dates. ScopeSignal is therefore not submitted to this
+event unless the organizer changes or clarifies that requirement. No
+entrant eligibility representation is inferred.
 
 ## Runtime and framework versions (installed, pinned in lockfile)
 

@@ -27,7 +27,9 @@ export default function NotFound() {
             }
           >
             <h2 style={{ marginBottom: 4 }}>Page not found</h2>
-            <p className="muted">This URL doesn&apos;t cite any page we can find an evidence span for.</p>
+            <p className="muted">
+              This URL doesn&apos;t cite any page we can find an evidence span for.
+            </p>
           </EmptyState>
         </div>
       </div>

@@ -65,7 +65,17 @@ Do not tune on the frozen test after inspecting final results. Document a new ev
 
 Treat <https://ai-builders-hackathon-2026.devpost.com/> as authoritative and re-check before submission. Working brief:
 
-- Event window is **August 1–25, 2026** with target deadline shown by Devpost; verify exact time/timezone.
+- The July 29 live Devpost overview says submissions run **August 10–25,
+  2026**, while the live Rules page says the hackathon begins **August 21**
+  and the submission deadline is **August 25**. Treat this contradiction as
+  unresolved and re-check before any submission.
+- The Rules page says all submissions must be created during the hackathon
+  period. Work created before either published start date must not be entered
+  unless the organizer changes or clarifies that rule.
+- Eligibility surfaces also conflict: the overview says students only and
+  excludes companies/professional organizations, while the Rules page lists
+  students, recent graduates, developers, practitioners, designers,
+  founders, and other builders.
 - Submit a working AI product, public GitHub repository, source/setup instructions, and demo up to **five minutes**.
 - Prepare a pitch deck capped at **ten slides**.
 - Evidence should map to innovation 20%, technical implementation 25%, problem/impact 25%, UX 15%, demo 15%.

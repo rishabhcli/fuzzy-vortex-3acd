@@ -40,10 +40,7 @@ export default function LoginPage() {
       }}
     >
       <div style={{ width: "100%", maxWidth: 420 }}>
-        <div
-          className="brand"
-          style={{ marginBottom: "var(--space-6)", justifyContent: "center" }}
-        >
+        <div className="brand" style={{ marginBottom: "var(--space-6)", justifyContent: "center" }}>
           <span className="brand-mark" aria-hidden />
           ScopeSignal
         </div>

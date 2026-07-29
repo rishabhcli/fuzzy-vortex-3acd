@@ -110,14 +110,20 @@ exact commands and the port block for this repository):
   **0% unsupported grounding-claim rate** — see [eval/report/summary.md](eval/report/summary.md).
 - A fully produced demo video with real captured product footage, real locally-generated
   Qwen3-TTS narration, original synthesized music, and real data-driven evaluation graphics —
-  see [demo/README.md](demo/README.md) and [demo/final/fuzzy-vortex-3acd-demo.mp4](demo/final/fuzzy-vortex-3acd-demo.mp4).
+  see [demo/README.md](demo/README.md), the
+  [local master](demo/final/fuzzy-vortex-3acd-demo.mp4), and the
+  [unlisted YouTube release](https://youtu.be/pVIz7aoOCSo).
+- A ten-slide pitch deck built from the real product, architecture, and frozen evaluation
+  evidence — see [demo/deck/ScopeSignal-pitch-deck.pptx](demo/deck/ScopeSignal-pitch-deck.pptx).
 
 **Honest gaps:** no live model key in this environment (runs in clearly-labeled fixture mode —
 see [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md) for the one-line activation path and smoke test);
 three practitioner usability sessions are designed but not yet conducted (see
-[docs/PRACTITIONER_EVAL.md](docs/PRACTITIONER_EVAL.md)); not deployed to a public URL; hackathon
-submission not performed (event window opens after this build — see
-[docs/SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md)).
+[docs/PRACTITIONER_EVAL.md](docs/PRACTITIONER_EVAL.md)); not deployed to a public URL. A final
+hackathon submission was not performed: the July 29 Devpost overview and Rules page conflict on
+the start date and eligibility, and the Rules page requires projects to be created during the
+hackathon period while this repository predates either published start date. See
+[docs/SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md).
 
 [PLAN.md](PLAN.md) contains schemas, policy, evaluation, and milestones — updated with actual
 completion state, not just the original plan. [AGENTS.md](AGENTS.md) contains non-negotiable

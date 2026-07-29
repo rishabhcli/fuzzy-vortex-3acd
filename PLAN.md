@@ -255,11 +255,13 @@ documentation standard (docs must reflect what shipped, not just what was planne
 - M4 (partial): demo video **is done** — real captured product footage, real
   `mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit` narration, original seeded music, real
   data-driven evaluation graphics, final MP4 validated against the required technical spec (see
-  `demo/README.md`, `demo/final/METADATA.md`). The ten-slide deck was **not produced** in this
-  pass. Public deployment and the actual hackathon submission were **not performed** — the entrant
-  eligibility check, deployment target authorization, and submission action all belong to the
-  human entrant, and the event window (per the live Devpost page checked during this build) had
-  not yet opened.
+  `demo/README.md`, `demo/final/METADATA.md`). The ten-slide deck is complete
+  at `demo/deck/ScopeSignal-pitch-deck.pptx`, and the public repository plus
+  unlisted video release are published. Public deployment was not performed.
+  The actual hackathon submission was not performed because the July 29 live
+  Rules page requires all submissions to be created during the hackathon
+  period, while this repository predates both start dates currently shown
+  across the conflicting overview and Rules pages.
 
 **Cut, per this file's own §2 and AGENTS.md's priority order (not silently dropped — recorded
 here as scope decisions):** DOCX support, the optional GitHub read-only evidence adapter,

@@ -15,8 +15,23 @@ function EmptyGlyph() {
       <line x1="9.5" y1="11" x2="20.5" y2="11" stroke="currentColor" strokeWidth="1.6" />
       <line x1="9.5" y1="16" x2="20.5" y2="16" stroke="currentColor" strokeWidth="1.6" />
       <line x1="9.5" y1="21" x2="16" y2="21" stroke="currentColor" strokeWidth="1.6" />
-      <circle cx="24.5" cy="24.5" r="6" fill="var(--color-paper)" stroke="currentColor" strokeWidth="1.6" />
-      <line x1="28.7" y1="28.7" x2="32" y2="32" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+      <circle
+        cx="24.5"
+        cy="24.5"
+        r="6"
+        fill="var(--color-paper)"
+        stroke="currentColor"
+        strokeWidth="1.6"
+      />
+      <line
+        x1="28.7"
+        y1="28.7"
+        x2="32"
+        y2="32"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+      />
     </svg>
   );
 }

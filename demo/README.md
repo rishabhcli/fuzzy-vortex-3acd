@@ -2,6 +2,9 @@
 
 Final deliverable: [`final/fuzzy-vortex-3acd-demo.mp4`](final/fuzzy-vortex-3acd-demo.mp4)
 (1920x1080, 30fps, H.264/yuv420p, AAC stereo, ~2:41, see `final/METADATA.md`).
+The unlisted release is <https://youtu.be/pVIz7aoOCSo>. YouTube Studio
+readback confirmed the custom product-frame thumbnail, authored timed English
+captions, HD processing, clear checks, and unlisted visibility.
 
 Storyboard: [`demo.yaml`](demo.yaml). Narration script: [`narration.md`](narration.md).
 

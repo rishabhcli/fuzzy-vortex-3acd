@@ -56,8 +56,17 @@ export default function ProjectLayout({ children }: { children: React.ReactNode 
             <span className="brand-mark" aria-hidden />
             ScopeSignal
           </Link>
-          <span className="muted" style={{ fontFamily: "var(--font-ui)", fontSize: 14, fontWeight: 500 }}>
-            / {project?.name ?? <span className="skeleton skeleton-line" style={{ display: "inline-block", width: 120, height: 12, verticalAlign: "middle" }} />}
+          <span
+            className="muted"
+            style={{ fontFamily: "var(--font-ui)", fontSize: 14, fontWeight: 500 }}
+          >
+            /{" "}
+            {project?.name ?? (
+              <span
+                className="skeleton skeleton-line"
+                style={{ display: "inline-block", width: 120, height: 12, verticalAlign: "middle" }}
+              />
+            )}
           </span>
         </div>
         <div className="top-bar-meta">
