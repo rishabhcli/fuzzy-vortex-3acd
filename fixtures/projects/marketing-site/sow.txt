@@ -1,0 +1,25 @@
+STATEMENT OF WORK - Brightleaf Agency Marketing Website
+
+Deliverable: Responsive marketing website with five core pages: home, about, services, blog, and contact.
+Acceptance criteria: All five core pages render correctly on both desktop and mobile viewports and score above 80 on Lighthouse performance.
+Owner: Web Team.
+
+Deliverable: Blog content management system for internal marketing staff.
+Acceptance criteria: Marketing staff can create, edit, and publish blog posts without engineering involvement.
+Owner: Web Team.
+Depends on: Responsive marketing website with five core pages: home, about, services, blog, and contact.
+
+Deliverable: Contact form that emails inquiries to the sales team.
+Acceptance criteria: Submitting the contact form sends an email notification to the sales inbox within one minute.
+Owner: Web Team.
+Depends on: Responsive marketing website with five core pages: home, about, services, blog, and contact.
+
+Excludes: Multi-language or internationalized site content of any kind.
+
+Excludes: E-commerce checkout or online payment processing functionality.
+
+Assumption: All page copy and imagery will be supplied by the client's marketing department before development begins.
+
+Definition: "core pages" means the home, about, services, blog, and contact pages only.
+
+Deadline: launch = 2026-10-01

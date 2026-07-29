@@ -1,0 +1,25 @@
+STATEMENT OF WORK - Harborview Health Analytics Rollout
+
+Deliverable: Self-service analytics dashboard showing weekly active users and retention by cohort.
+Acceptance criteria: A logged-in stakeholder can view weekly active users and four-week retention broken down by signup cohort.
+Owner: Analytics Team.
+
+Deliverable: Scheduled weekly email digest of the top three dashboard metrics to leadership.
+Acceptance criteria: Leadership receives an email every Monday at 07:00 summarizing the top three dashboard metrics from the prior week.
+Owner: Analytics Team.
+Depends on: Self-service analytics dashboard showing weekly active users and retention by cohort.
+
+Deliverable: Data dictionary documenting every metric definition used in the dashboard.
+Acceptance criteria: Every metric shown on the dashboard has a corresponding entry in the data dictionary with its exact calculation.
+Owner: Analytics Team.
+Depends on: Self-service analytics dashboard showing weekly active users and retention by cohort.
+
+Excludes: Predictive or machine-learning-based forecasting of any kind.
+
+Excludes: Custom report building by end users.
+
+Assumption: Event tracking instrumentation is already implemented in the client's product before this project begins.
+
+Definition: "retention" means the percentage of a signup cohort that remains active in a given later week, as defined in the data dictionary.
+
+Deadline: launch = 2026-10-20

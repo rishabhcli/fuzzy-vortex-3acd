@@ -1,0 +1,25 @@
+STATEMENT OF WORK - Cascade Logistics Internal Operations Tool
+
+Deliverable: Internal tool for operations staff to track and update shipment status by order ID.
+Acceptance criteria: An operations staff member can search by order ID and update its shipment status in under three clicks.
+Owner: Internal Tools Team.
+
+Deliverable: Role-based access so only operations staff and managers can edit shipment records.
+Acceptance criteria: A user without the operations or manager role cannot edit a shipment record and receives a permission-denied message.
+Owner: Internal Tools Team.
+Depends on: Internal tool for operations staff to track and update shipment status by order ID.
+
+Deliverable: Daily export of shipment status changes to a CSV file for the finance team.
+Acceptance criteria: A CSV file listing every shipment status change from the previous day is available by 06:00 each morning.
+Owner: Internal Tools Team.
+Depends on: Internal tool for operations staff to track and update shipment status by order ID.
+
+Excludes: Customer-facing shipment tracking of any kind.
+
+Excludes: Integration with third-party carrier APIs.
+
+Assumption: Operations staff already have existing company single sign-on accounts to log in with.
+
+Definition: "operations staff" means employees assigned to the fulfillment department in the HR system.
+
+Deadline: launch = 2026-09-20

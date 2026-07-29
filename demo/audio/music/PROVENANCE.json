@@ -1,0 +1,14 @@
+{
+  "seed": 20260722,
+  "sampleRate": 44100,
+  "bpm": 84,
+  "durationSeconds": 161.0,
+  "rootHz": 65.41,
+  "scale": "major pentatonic (seeded random walk for mallet line)",
+  "layers": [
+    "soft sub-bass pulse (sine + faint 2nd harmonic)",
+    "sparse mallet motif (sine + 2nd/slightly-detuned-3rd harmonic)"
+  ],
+  "vocals": false,
+  "generatedBy": "demo/scripts/generate_music.py"
+}

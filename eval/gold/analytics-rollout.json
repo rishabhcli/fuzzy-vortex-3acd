@@ -1,0 +1,68 @@
+{
+  "projectSlug": "analytics-rollout",
+  "sowPath": "fixtures/projects/analytics-rollout/sow.txt",
+  "cases": [
+    {
+      "id": "analytics-rollout-01",
+      "requestText": "Can a logged-in stakeholder still view weekly active users and four-week retention broken down by signup cohort?",
+      "goldLabel": "included",
+      "rationale": "Restates the core self-service dashboard deliverable verbatim."
+    },
+    {
+      "id": "analytics-rollout-02",
+      "requestText": "Confirm every metric shown on the dashboard still has a matching entry in the data dictionary with its exact calculation.",
+      "goldLabel": "included",
+      "rationale": "Restates the data dictionary deliverable verbatim."
+    },
+    {
+      "id": "analytics-rollout-03",
+      "requestText": "We'd like the dashboard to start forecasting next quarter's retention using a machine-learning model.",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Directly conflicts with the predictive/ML forecasting exclusion.",
+      "relatedLabelSubstring": "Predictive"
+    },
+    {
+      "id": "analytics-rollout-04",
+      "requestText": "Could stakeholders build their own custom reports by dragging and dropping metrics onto a canvas?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Directly conflicts with the custom report building exclusion.",
+      "relatedLabelSubstring": "Custom report"
+    },
+    {
+      "id": "analytics-rollout-05",
+      "requestText": "Can we add a feature letting stakeholders export raw event-level data to their own laptops?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Raw event-level export is a new capability with no overlap in the SOW."
+    },
+    {
+      "id": "analytics-rollout-06",
+      "requestText": "The weekly digest email should be sent at a reasonable time so leadership sees it first thing Monday.",
+      "goldLabel": "ambiguous",
+      "rationale": "\"Reasonable\" is an undefined timing term with no linked definition in the baseline."
+    },
+    {
+      "id": "analytics-rollout-07",
+      "requestText": "Please confirm leadership still gets the weekly email digest of the top three dashboard metrics every Monday at 7am.",
+      "goldLabel": "included",
+      "rationale": "Restates the weekly email digest deliverable verbatim."
+    },
+    {
+      "id": "analytics-rollout-08",
+      "requestText": "The dashboard's charts should use a basic, standard color palette across every metric.",
+      "goldLabel": "ambiguous",
+      "rationale": "\"Standard color palette\" is undefined and unacceptance-testable as written."
+    },
+    {
+      "id": "analytics-rollout-09",
+      "requestText": "Could we add role-based sharing so stakeholders can send dashboard snapshots to external partners?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "External sharing/permissions is a new capability with no overlap in the SOW."
+    },
+    {
+      "id": "analytics-rollout-10",
+      "requestText": "Double check the retention numbers on the dashboard match the percentage definition in the data dictionary.",
+      "goldLabel": "included",
+      "rationale": "This restates the data dictionary + retention definition relationship as a status check."
+    }
+  ]
+}

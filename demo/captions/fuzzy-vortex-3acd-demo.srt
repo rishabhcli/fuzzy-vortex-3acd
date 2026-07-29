@@ -1,0 +1,151 @@
+1
+00:00:00,000 --> 00:00:02,405
+Every dev agency knows this moment.
+
+2
+00:00:02,405 --> 00:00:08,658
+A client emails: "can you also add enterprise SSO before launch?" Is that already in
+scope?
+
+3
+00:00:08,658 --> 00:00:10,308
+Or is it a change order?
+
+4
+00:00:10,308 --> 00:00:16,080
+Right now, someone digs through a PDF and guesses — and that guess costs real money.
+
+5
+00:00:17,580 --> 00:00:18,913
+This is ScopeSignal.
+
+6
+00:00:18,913 --> 00:00:21,647
+I'll import the actual statement of work.
+
+7
+00:00:21,647 --> 00:00:28,247
+It parses every deliverable, every acceptance test, every exclusion — and it never
+just summarizes.
+
+8
+00:00:28,247 --> 00:00:30,313
+Look at this login requirement.
+
+9
+00:00:30,313 --> 00:00:35,113
+That underline is the exact sentence it came from, hashed and versioned.
+
+10
+00:00:35,113 --> 00:00:36,780
+Nothing here is invented.
+
+11
+00:00:41,474 --> 00:00:45,250
+A human reviews every proposal before any of it counts.
+
+12
+00:00:45,250 --> 00:00:49,232
+I approve the deliverable, its acceptance test, its owner.
+
+13
+00:00:49,232 --> 00:00:53,008
+Once I'm done reviewing, I freeze baseline version one.
+
+14
+00:00:53,008 --> 00:01:00,354
+From this point on, it's immutable — no import, and no model, can quietly change
+what we already agreed to.
+
+15
+00:01:07,281 --> 00:01:13,941
+Now the real request comes in: "we'd like enterprise SSO for our corporate clients
+before launch." Watch what happens.
+
+16
+00:01:13,941 --> 00:01:15,409
+ScopeSignal doesn't guess.
+
+17
+00:01:15,409 --> 00:01:25,117
+It checks the frozen baseline and finds this exact line: "excludes third-party
+identity providers and single sign-on integrations of any kind." Out of baseline —
+and cited.
+
+18
+00:01:25,117 --> 00:01:25,738
+Not a vibe.
+
+19
+00:01:25,738 --> 00:01:26,641
+An exact clause.
+
+20
+00:01:30,312 --> 00:01:36,817
+It drafts a change request: what's affected, proposed acceptance tests, open
+decisions.
+
+21
+00:01:36,817 --> 00:01:42,052
+Notice what's missing — no price, no legal language, no promised date.
+
+22
+00:01:42,052 --> 00:01:43,846
+That's not an oversight.
+
+23
+00:01:43,846 --> 00:01:46,164
+The schema has no field for it.
+
+24
+00:01:46,164 --> 00:01:48,632
+I can edit this, then approve it.
+
+25
+00:01:49,132 --> 00:01:54,432
+Approving this proposes new requirements for review — it doesn't sneak them into the
+baseline.
+
+26
+00:01:54,432 --> 00:01:59,787
+Once I approve those too, baseline version two freezes, with an exact diff against
+version one.
+
+27
+00:01:59,787 --> 00:02:03,452
+Every decision along the way lives in an append-only audit trail.
+
+28
+00:02:06,263 --> 00:02:14,492
+We tested this against fifty labeled change requests across five projects, against a
+keyword baseline and a plain document-chat baseline.
+
+29
+00:02:14,492 --> 00:02:17,014
+ScopeSignal: seventy-six percent accuracy.
+
+30
+00:02:17,014 --> 00:02:18,155
+Direct chat: sixty.
+
+31
+00:02:18,155 --> 00:02:25,543
+And critically, zero unsupported grounding claims — when it says something's
+covered, it can always show you exactly where.
+
+32
+00:02:27,043 --> 00:02:34,190
+Today this is running in fixture mode — there's no live model key in this
+environment — and practitioner testing is still ahead of us.
+
+33
+00:02:34,190 --> 00:02:35,470
+This isn't legal advice.
+
+34
+00:02:35,470 --> 00:02:37,870
+It's a second opinion you can actually check.
+
+35
+00:02:37,870 --> 00:02:38,883
+That's ScopeSignal.

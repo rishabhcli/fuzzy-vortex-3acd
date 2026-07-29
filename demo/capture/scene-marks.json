@@ -1,0 +1,42 @@
+[
+  {
+    "scene": "scene_02_import_start",
+    "atMs": 3228
+  },
+  {
+    "scene": "scene_02_import_end",
+    "atMs": 26622
+  },
+  {
+    "scene": "scene_03_review_start",
+    "atMs": 26622
+  },
+  {
+    "scene": "scene_03_review_end",
+    "atMs": 51929
+  },
+  {
+    "scene": "scene_04_analysis_start",
+    "atMs": 51929
+  },
+  {
+    "scene": "scene_04_analysis_end",
+    "atMs": 74460
+  },
+  {
+    "scene": "scene_05_artifact_start",
+    "atMs": 74460
+  },
+  {
+    "scene": "scene_05_artifact_end",
+    "atMs": 84272
+  },
+  {
+    "scene": "scene_06_baseline_v2_start",
+    "atMs": 84272
+  },
+  {
+    "scene": "scene_06_baseline_v2_end",
+    "atMs": 100903
+  }
+]

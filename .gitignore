@@ -1,0 +1,23 @@
+node_modules/
+.pnpm-store/
+dist/
+build/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
+.run/
+eval/report/*.json.tmp
+.venv/
+__pycache__/
+playwright-report/
+test-results/
+
+# Demo media deliverables ARE committed intentionally (see demo/README.md) -
+# only ignore scratch/intermediate render output, not final artifacts.
+demo/capture/*.tmp.*
+demo/animation/node_modules/
+demo/animation/.remotion-cache/

@@ -79,16 +79,16 @@ Agents may fix build, model, deployment, public-repo, demo, deck, media, and for
 
 Target 3:45–4:30, never over five minutes.
 
-| Time | Scene | Proof |
-|---:|---|---|
-| 0:00–0:20 | SSO scope-conflict problem | Concrete agency decision, not generic document chat |
-| 0:20–0:55 | Import SOW/email and inspect citations | Immutable sources, span quality/provenance |
-| 0:55–1:30 | Review graph and freeze v1 | Deliverable→test→owner/dependency/exclusion; human approval |
-| 1:30–2:15 | Analyze “enterprise SSO before launch” | Cited out-of-baseline dimensions and affected requirements |
-| 2:15–2:55 | Draft/edit/approve change request | Revised tests/open decisions; no price/legal commitment |
-| 2:55–3:25 | Baseline v2/audit | Exact version/diff/correction trail |
-| 3:25–4:00 | 50-case eval vs direct-chat/keyword | Per-class, citation, unsupported claims, abstention |
-| 4:00–4:15 | User evidence and limitation | Formative users; not legal advice |
+|      Time | Scene                                  | Proof                                                       |
+| --------: | -------------------------------------- | ----------------------------------------------------------- |
+| 0:00–0:20 | SSO scope-conflict problem             | Concrete agency decision, not generic document chat         |
+| 0:20–0:55 | Import SOW/email and inspect citations | Immutable sources, span quality/provenance                  |
+| 0:55–1:30 | Review graph and freeze v1             | Deliverable→test→owner/dependency/exclusion; human approval |
+| 1:30–2:15 | Analyze “enterprise SSO before launch” | Cited out-of-baseline dimensions and affected requirements  |
+| 2:15–2:55 | Draft/edit/approve change request      | Revised tests/open decisions; no price/legal commitment     |
+| 2:55–3:25 | Baseline v2/audit                      | Exact version/diff/correction trail                         |
+| 3:25–4:00 | 50-case eval vs direct-chat/keyword    | Per-class, citation, unsupported claims, abstention         |
+| 4:00–4:15 | User evidence and limitation           | Formative users; not legal advice                           |
 
 Use synthetic documents, readable citations, one consistent run ID, captions, and clean audio. Do not hide model corrections or splice separate sources/runs as one project.
 
@@ -137,4 +137,3 @@ Protect source mapping, evidence validation, graph review, baseline immutability
 ## Human approval boundary
 
 The human entrant approves confidential-source use, practitioner consent/disclosure, commercial/legal claims, public deployment/data, final video/deck, entrant facts, and submission. Agents never send client messages, edit contracts, publish private sources, or manufacture evidence/eligibility.
-

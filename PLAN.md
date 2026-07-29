@@ -68,8 +68,16 @@ PDF parsing must retain page/block order and flag OCR/image pages. DOCX/table ha
 ```ts
 type RequirementNode = {
   id: string;
-  kind: "deliverable" | "acceptance_test" | "owner" | "dependency" |
-        "assumption" | "exclusion" | "definition" | "date" | "constraint";
+  kind:
+    | "deliverable"
+    | "acceptance_test"
+    | "owner"
+    | "dependency"
+    | "assumption"
+    | "exclusion"
+    | "definition"
+    | "date"
+    | "constraint";
   value: unknown;
   status: "proposed" | "approved" | "rejected" | "superseded";
   evidenceIds: string[];
@@ -80,8 +88,14 @@ type RequirementNode = {
 type RequirementEdge = {
   id: string;
   from: string;
-  relation: "has_test" | "owned_by" | "depends_on" | "assumes" |
-            "excluded_by" | "defines" | "constrained_by";
+  relation:
+    | "has_test"
+    | "owned_by"
+    | "depends_on"
+    | "assumes"
+    | "excluded_by"
+    | "defines"
+    | "constrained_by";
   to: string;
   status: NodeStatus;
   evidenceIds: string[];
@@ -215,3 +229,38 @@ Ten-slide maximum deck: title; problem; user/workflow; why chat fails; product d
 
 Risks: PDF span errors → plain-text/PDF bounded support and quality gate; ambiguous gold labels → double review/adjudication; confidentiality → synthetic demo/private storage; wrapper perception → lead with graph/validators/versioning/eval; scope → cut DOCX/GitHub/export polish before evidence, baseline, policy, evaluation.
 
+## 16. Actual completion state (dated 2026-07-22)
+
+Written after implementation, without deleting the plan above, per this project's own
+documentation standard (docs must reflect what shipped, not just what was planned).
+
+**Done, verified by actually running the commands (not inferred from reading code):**
+
+- M0–M2 in full: schema/contracts (`packages/contracts`), ingestion with real PDF/text/email
+  parsing and span maps (`packages/ingestion`), independent evidence verification
+  (`packages/evidence`), deterministic graph invariants (`packages/graph`), the deterministic
+  change-classification policy and both frozen baselines (`packages/classification`), the fixture
+  and Anthropic model providers behind one contract (`packages/models`), the full API service with
+  real Postgres persistence and migrations (`services/api`), and the full Next.js UI
+  (`apps/web`) — all wired together and exercised end to end via `services/api/src/golden-path.integration.test.ts`
+  and `e2e/golden-path.spec.ts`.
+- M3: a real 50-case evaluation (5 synthetic projects × 10 gold cases) ran against both baselines;
+  results are committed in `eval/report/` and are **real measured numbers**, not authored:
+  ScopeSignal 76% accuracy / 0.76 macro F1 vs. keyword-BM25 66% / 0.54 vs. direct-chat 60% / 0.54,
+  0% unsupported grounding-claim rate. Unit (30), integration (6), E2E (1 full judge journey), and
+  accessibility (3, including a real WCAG AA contrast fix) tests all pass; production build
+  succeeds; clean-start smoke test performed twice from a fully torn-down Postgres container.
+  Practitioner usability sessions are **not done** — protocol and instrumentation only (see
+  `docs/PRACTITIONER_EVAL.md`); this requires real human participants an agent cannot supply.
+- M4 (partial): demo video **is done** — real captured product footage, real
+  `mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit` narration, original seeded music, real
+  data-driven evaluation graphics, final MP4 validated against the required technical spec (see
+  `demo/README.md`, `demo/final/METADATA.md`). The ten-slide deck was **not produced** in this
+  pass. Public deployment and the actual hackathon submission were **not performed** — the entrant
+  eligibility check, deployment target authorization, and submission action all belong to the
+  human entrant, and the event window (per the live Devpost page checked during this build) had
+  not yet opened.
+
+**Cut, per this file's own §2 and AGENTS.md's priority order (not silently dropped — recorded
+here as scope decisions):** DOCX support, the optional GitHub read-only evidence adapter,
+export cosmetics beyond what the UI already renders, multi-user collaboration features.

@@ -1,0 +1,68 @@
+{
+  "projectSlug": "mobile-app",
+  "sowPath": "fixtures/projects/mobile-app/sow.txt",
+  "cases": [
+    {
+      "id": "mobile-app-01",
+      "requestText": "Can a registered user still log in on iOS or Android and see their 20 most recent activities in the feed?",
+      "goldLabel": "included",
+      "rationale": "Restates the core login-and-feed deliverable verbatim."
+    },
+    {
+      "id": "mobile-app-02",
+      "requestText": "Confirm the app still shows the last-loaded activity feed when there's no network connection.",
+      "goldLabel": "included",
+      "rationale": "Restates the offline-mode deliverable verbatim."
+    },
+    {
+      "id": "mobile-app-03",
+      "requestText": "We'd like to add a premium subscription tier with in-app purchases for extra features.",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Directly conflicts with the in-app purchases/subscription exclusion.",
+      "relatedLabelSubstring": "In-app purchases"
+    },
+    {
+      "id": "mobile-app-04",
+      "requestText": "Users should be able to upload and play short videos in their activity feed posts.",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Directly conflicts with the video upload/playback exclusion.",
+      "relatedLabelSubstring": "Video upload"
+    },
+    {
+      "id": "mobile-app-05",
+      "requestText": "Could we add a group messaging feature so users can chat with several followed users at once?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Group messaging is a new capability with no overlap in the SOW."
+    },
+    {
+      "id": "mobile-app-06",
+      "requestText": "Push notifications should arrive within a reasonable amount of time after a followed user posts.",
+      "goldLabel": "ambiguous",
+      "rationale": "\"Reasonable\" is an undefined timing term with no linked definition in the baseline."
+    },
+    {
+      "id": "mobile-app-07",
+      "requestText": "Please confirm a user still gets a push notification within five minutes of a followed user posting new activity.",
+      "goldLabel": "included",
+      "rationale": "Restates the push-notification deliverable's acceptance test verbatim."
+    },
+    {
+      "id": "mobile-app-08",
+      "requestText": "The activity feed should use basic, standard iconography so it feels familiar to users.",
+      "goldLabel": "ambiguous",
+      "rationale": "\"Standard iconography\" is undefined and unacceptance-testable as written."
+    },
+    {
+      "id": "mobile-app-09",
+      "requestText": "Can we add a public leaderboard ranking users by how many activities they've posted?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "A public leaderboard is a new capability with no overlap in the SOW."
+    },
+    {
+      "id": "mobile-app-10",
+      "requestText": "Double check the app still caches the activity feed so it displays correctly with no network connection.",
+      "goldLabel": "included",
+      "rationale": "This is the acceptance test for the offline-mode deliverable, phrased as a status check."
+    }
+  ]
+}

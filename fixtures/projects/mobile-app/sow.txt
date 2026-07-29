@@ -1,0 +1,25 @@
+STATEMENT OF WORK - Fernway Social Mobile App
+
+Deliverable: Native iOS and Android mobile app with account login and a personalized activity feed.
+Acceptance criteria: A registered user can log in on iOS or Android and see a feed of their 20 most recent activities.
+Owner: Mobile Team.
+
+Deliverable: Push notification when a followed user posts new activity.
+Acceptance criteria: A user receives a push notification within five minutes of a followed user posting new activity.
+Owner: Mobile Team.
+Depends on: Native iOS and Android mobile app with account login and a personalized activity feed.
+
+Deliverable: Offline mode that caches the last-loaded activity feed.
+Acceptance criteria: The app displays the last-loaded activity feed when opened without a network connection.
+Owner: Mobile Team.
+Depends on: Native iOS and Android mobile app with account login and a personalized activity feed.
+
+Excludes: In-app purchases or any paid subscription functionality.
+
+Excludes: Video upload or video playback features.
+
+Assumption: App store developer accounts for both iOS and Android are already provisioned by the client.
+
+Definition: "followed user" means an account the user has explicitly added to their follow list within the app.
+
+Deadline: launch = 2026-12-05

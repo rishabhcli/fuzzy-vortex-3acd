@@ -1,0 +1,13 @@
+packages:
+  - "apps/*"
+  - "services/*"
+  - "packages/*"
+  - "demo/animation"
+allowBuilds:
+  esbuild: true
+  sharp: true
+minimumReleaseAgeExclude:
+  - "@anthropic-ai/sdk@0.112.4"
+onlyBuiltDependencies:
+  - esbuild
+  - sharp

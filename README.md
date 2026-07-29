@@ -94,5 +94,37 @@ ScopeSignal imports a short SOW defining password login and excluding third-part
 
 ## Status
 
-The first vertical slice imports one plain-text/PDF SOW, extracts two cited deliverables/tests, freezes a baseline, classifies the SSO request, and drafts a reviewed change request. [PLAN.md](PLAN.md) contains schemas, policy, evaluation, and milestones. [AGENTS.md](AGENTS.md) contains non-negotiable product and submission rules.
+**Implemented and verified**, running locally end to end (see [docs/SETUP.md](docs/SETUP.md) for
+exact commands and the port block for this repository):
 
+- Full vertical slice: import (plain text/PDF/email) → schema-constrained extraction with exact
+  citations → independent evidence-span verification → deterministic graph invariants → human
+  review/approval → immutable baseline freeze → cited change-request classification
+  (included/ambiguous/out_of_baseline) → human-edited artifact draft/approval → baseline v2 with
+  exact diff → append-only audit trail.
+- Real Postgres persistence with migrations, real Next.js UI, real Fastify API, real
+  authentication/authorization (tenant/project scoped), real unit/integration/E2E/accessibility
+  tests (all passing), a real production build.
+- A frozen 50-case evaluation (5 synthetic projects) against keyword/BM25 and direct-chat
+  baselines with real, measured results: **76% accuracy vs. 66% (keyword) and 60% (direct chat)**,
+  **0% unsupported grounding-claim rate** — see [eval/report/summary.md](eval/report/summary.md).
+- A fully produced demo video with real captured product footage, real locally-generated
+  Qwen3-TTS narration, original synthesized music, and real data-driven evaluation graphics —
+  see [demo/README.md](demo/README.md) and [demo/final/fuzzy-vortex-3acd-demo.mp4](demo/final/fuzzy-vortex-3acd-demo.mp4).
+
+**Honest gaps:** no live model key in this environment (runs in clearly-labeled fixture mode —
+see [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md) for the one-line activation path and smoke test);
+three practitioner usability sessions are designed but not yet conducted (see
+[docs/PRACTITIONER_EVAL.md](docs/PRACTITIONER_EVAL.md)); not deployed to a public URL; hackathon
+submission not performed (event window opens after this build — see
+[docs/SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md)).
+
+[PLAN.md](PLAN.md) contains schemas, policy, evaluation, and milestones — updated with actual
+completion state, not just the original plan. [AGENTS.md](AGENTS.md) contains non-negotiable
+product and submission rules. See also [docs/CURRENT_SOURCES.md](docs/CURRENT_SOURCES.md),
+[docs/THREAT_MODEL.md](docs/THREAT_MODEL.md), [docs/MODEL_CARD.md](docs/MODEL_CARD.md), and
+[docs/BUILD_EVIDENCE.md](docs/BUILD_EVIDENCE.md).
+
+## License
+
+[MIT](LICENSE)

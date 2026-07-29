@@ -1,0 +1,152 @@
+# ScopeSignal demo storyboard.
+# Duration budget: target 3:45-4:30, hard limit 5:00, this cut targets 4:19 (41s of headroom).
+# seed: DEMO_SEED=scopesignal-demo-v1 (see scripts/demo-reset.ts) - every scene assumes this
+# deterministic project/data state, reproducible from a clean `pnpm run db:reset` + the capture
+# script in demo/scripts/.
+
+video:
+  width: 1920
+  height: 1080
+  fps: 30
+  hard_limit_seconds: 300
+  target_max_seconds: 295 # >= 5s below hard limit
+
+scenes:
+  - id: scene_01_problem
+    start: "0:00"
+    end: "0:19"
+    product_state: "cold open, no product on screen yet"
+    capture_source: animation/title-card (Remotion-generated, no live footage needed for the hook)
+    narration_ref: demo/narration.md#scene-1--the-problem-000019-19s
+    on_screen_text:
+      - "A client asks for one more thing."
+      - "Is it already in scope?"
+    animation_cue: "animated email bubble -> question mark -> cut to product"
+    cursor_camera: "n/a (motion graphic, no cursor)"
+    music_cue: "cold open pulse, sparse, builds through the scene"
+    expected_proof: "states the costly-ambiguity problem concretely, not generically"
+    transition: "hard cut to live product"
+    fallback_source: "static title card if animation render fails"
+
+  - id: scene_02_import
+    start: "0:19"
+    end: "0:54"
+    product_state: "empty project 'Riverstone Analytics Portal', Sources tab"
+    capture_source: capture/02-import.webm (Playwright recording)
+    narration_ref: demo/narration.md#scene-2--import-and-citations-020055-35s
+    on_screen_text:
+      - "Immutable source, content-hashed"
+    animation_cue: "lower-third: 'Import -> SHA-256 hash -> parsed graph'; callout circles the citation underline"
+    cursor_camera: "cursor pastes SOW text, clicks Import, then hovers the citation underline on the resulting deliverable"
+    music_cue: "steady, unobtrusive under narration"
+    expected_proof: "real source import, real evidence-span citation shown inline"
+    transition: "cross-fade to graph review"
+    fallback_source: "none - live capture required, no fallback for this scene"
+
+  - id: scene_03_review_freeze
+    start: "0:54"
+    end: "1:29"
+    product_state: "Requirements graph tab, 11 proposed nodes / 7 proposed edges"
+    capture_source: capture/03-review-freeze.webm
+    narration_ref: demo/narration.md#scene-3--review-and-freeze-baseline-v1-055130-35s
+    on_screen_text:
+      - "Human approval required for every fact"
+    animation_cue: "lower-third: 'Baseline v1 - frozen, immutable'; checkmark animation on each Approve click"
+    cursor_camera: "cursor clicks Approve down the node/edge list, then clicks Freeze baseline"
+    music_cue: "steady"
+    expected_proof: "deliverable -> test -> owner/dependency/exclusion chain; explicit human approval; freeze action"
+    transition: "cut to Change requests tab"
+    fallback_source: "none - live capture required"
+
+  - id: scene_04_sso_analysis
+    start: "1:29"
+    end: "2:14"
+    product_state: "Change requests tab, SSO request submitted against frozen baseline v1"
+    capture_source: capture/04-sso-analysis.webm
+    narration_ref: demo/narration.md#scene-4--analyzing-the-sso-request-129215-45s
+    on_screen_text:
+      - "OUT OF BASELINE - conflicts_with_exclusion"
+    animation_cue: "callout box draws a line from the classification pill to the cited exclusion quote"
+    cursor_camera: "cursor pastes the SSO request text, clicks Classify, then scrolls to the cited evidence"
+    music_cue: "slight lift in tension going into the reveal, resolves on the citation"
+    expected_proof: "cited out-of-baseline dimension (conflicts_with_exclusion) and the affected requirement"
+    transition: "cut, staying on the same screen"
+    fallback_source: "none - live capture required"
+
+  - id: scene_05_artifact
+    start: "2:14"
+    end: "2:54"
+    product_state: "same change-request detail page, draft artifact panel"
+    capture_source: capture/05-artifact.webm
+    narration_ref: demo/narration.md#scene-5--draft-edit-approve-214255-40s
+    on_screen_text:
+      - "No price / legal / schedule field exists in this schema"
+    animation_cue: "lower-third lists the artifact fields, with a struck-through 'price' / 'legal' / 'date' to show what's structurally absent"
+    cursor_camera: "cursor edits the draft textarea, clicks Approve"
+    music_cue: "steady"
+    expected_proof: "revised acceptance tests, open decisions, no price/legal/schedule commitment; explicit approval"
+    transition: "cut to Requirements graph tab"
+    fallback_source: "none - live capture required"
+
+  - id: scene_06_baseline_v2
+    start: "2:54"
+    end: "3:24"
+    product_state: "Requirements graph showing 2 new proposed nodes, then Baseline tab showing v2 diff"
+    capture_source: capture/06-baseline-v2.webm
+    narration_ref: demo/narration.md#scene-6--baseline-v2-and-audit-254324-30s
+    on_screen_text:
+      - "Baseline v2 - exact diff vs. v1"
+    animation_cue: "diff panel highlights addedNodeIds/addedEdgeIds in green as it scrolls into view"
+    cursor_camera: "cursor approves the 2 new nodes + edge, clicks Freeze baseline, then opens Audit trail"
+    music_cue: "steady, warm resolution chord under 'audit trail'"
+    expected_proof: "exact version/diff; append-only audit trail entries visible"
+    transition: "cut to evaluation results screen (static image, see fallback)"
+    fallback_source: "static screenshot of eval/report/summary.md rendered as an image if no dedicated eval UI screen exists"
+
+  - id: scene_07_evaluation
+    start: "3:24"
+    end: "3:59"
+    product_state: "n/a - data visualization of eval/report/results.json"
+    capture_source: animation/eval-results (Remotion chart driven directly by eval/report/results.json)
+    narration_ref: demo/narration.md#scene-7--evaluation-vs-baselines-324400-35s
+    on_screen_text:
+      - "76% vs 66% (keyword) vs 60% (direct chat)"
+      - "0% unsupported grounding claims"
+    animation_cue: "animated bar-chart reveal, one bar per system, sourced directly from results.json (no invented numbers)"
+    cursor_camera: "n/a (data visualization)"
+    music_cue: "confident, resolving"
+    expected_proof: "per-system accuracy comparison and the unsupported-claim-rate metric, both real measured numbers"
+    transition: "cut to closing card"
+    fallback_source: "static bar chart image rendered from the same JSON if the Remotion composition fails to render in time"
+
+  - id: scene_08_limitation_close
+    start: "3:59"
+    end: "4:19"
+    product_state: "n/a - closing card"
+    capture_source: animation/closing-card
+    narration_ref: demo/narration.md#scene-8--honest-limitation-and-close-400420-20s
+    on_screen_text:
+      - "FIXTURE MODE today - no live model key in this environment"
+      - "Practitioner testing: not yet conducted"
+      - "Not legal advice."
+    animation_cue: "restrained fade-in of the three limitation lines, then the wordmark"
+    cursor_camera: "n/a"
+    music_cue: "resolves cleanly to silence in the last second"
+    expected_proof: "honest, on-screen limitation disclosure matching docs/MODEL_CARD.md and docs/PRACTITIONER_EVAL.md"
+    transition: "fade to black"
+    fallback_source: "static closing card if animation render fails"
+
+captions:
+  source: demo/narration.md
+  formats: [srt, vtt]
+  burned_in: false # separate .srt/.vtt shipped; burn-in only if the submission platform requires it
+
+audio:
+  narration_takes_per_scene: 2 # render at least 2 takes for scenes 4, 5, 7 (the load-bearing evidence beats)
+  music:
+    bpm: 84
+    key: "restrained, sparse mallet + soft bass pulse, no vocals, no trailer percussion"
+    duck_under_narration_db: -14
+  mix_target:
+    integrated_lufs: -16
+    true_peak_dbtp: -1

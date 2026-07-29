@@ -1,0 +1,68 @@
+{
+  "projectSlug": "marketing-site",
+  "sowPath": "fixtures/projects/marketing-site/sow.txt",
+  "cases": [
+    {
+      "id": "marketing-site-01",
+      "requestText": "Can you double check that the contact form emails inquiries to the sales team like it's supposed to?",
+      "goldLabel": "included",
+      "rationale": "Restates the contact-form deliverable and its acceptance test; already scoped."
+    },
+    {
+      "id": "marketing-site-02",
+      "requestText": "We'd like our internal marketing staff to have blog content management system access so they can publish new posts without needing engineering help.",
+      "goldLabel": "included",
+      "rationale": "Restates the blog CMS deliverable verbatim."
+    },
+    {
+      "id": "marketing-site-03",
+      "requestText": "We'd like to add French and German language versions of the site for our European customers.",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Directly conflicts with the multi-language/internationalization exclusion.",
+      "relatedLabelSubstring": "Multi-language"
+    },
+    {
+      "id": "marketing-site-04",
+      "requestText": "Could we add a members-only area where users can log in and save their favorite blog posts?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Account login and saved favorites is a new capability not in the SOW."
+    },
+    {
+      "id": "marketing-site-05",
+      "requestText": "We want to add an online store with checkout and payment processing so we can sell branded merchandise directly on the site.",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Directly conflicts with the e-commerce/payment exclusion.",
+      "relatedLabelSubstring": "E-commerce"
+    },
+    {
+      "id": "marketing-site-06",
+      "requestText": "Make sure the pages load at a reasonable speed for visitors on slower connections.",
+      "goldLabel": "ambiguous",
+      "rationale": "\"Reasonable\" is an undefined performance term with no linked definition in the baseline."
+    },
+    {
+      "id": "marketing-site-07",
+      "requestText": "Can we confirm the marketing website is responsive across all five core pages: home, about, services, blog, and contact?",
+      "goldLabel": "included",
+      "rationale": "Restates the core responsive-website deliverable verbatim."
+    },
+    {
+      "id": "marketing-site-08",
+      "requestText": "The blog should follow standard formatting so it looks consistent from post to post.",
+      "goldLabel": "ambiguous",
+      "rationale": "\"Standard formatting\" is undefined and unacceptance-testable as written."
+    },
+    {
+      "id": "marketing-site-09",
+      "requestText": "Could you also set up a customer support live chat widget on every page?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Live chat support is a new capability with no overlap in the SOW."
+    },
+    {
+      "id": "marketing-site-10",
+      "requestText": "Can you confirm the marketing website passes Lighthouse performance checks above 80 on both desktop and mobile?",
+      "goldLabel": "included",
+      "rationale": "This is the acceptance test for the core deliverable, phrased as a status check rather than a restatement of the deliverable itself - a harder paraphrase that tests whether matching reaches linked acceptance-test evidence, not just deliverable text."
+    }
+  ]
+}

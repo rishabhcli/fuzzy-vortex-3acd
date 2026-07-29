@@ -1,0 +1,8 @@
+mlx==0.32.0
+mlx-audio==0.4.5
+mlx-lm==0.31.3
+mlx-metal==0.32.0
+numpy==2.5.1
+pillow==12.3.0
+scipy==1.18.0
+transformers==5.12.1

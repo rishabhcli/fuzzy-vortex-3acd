@@ -1,0 +1,24 @@
+{
+  "name": "@scopesignal/demo-animation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "remotion render src/index.ts DemoComposition ../final/fuzzy-vortex-3acd-demo.mp4",
+    "still": "remotion still src/index.ts",
+    "studio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.496",
+    "@remotion/google-fonts": "4.0.496",
+    "@remotion/media-utils": "4.0.496",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.496"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "typescript": "5.7.3",
+    "zod": "4.3.6"
+  }
+}

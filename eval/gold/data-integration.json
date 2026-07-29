@@ -1,0 +1,68 @@
+{
+  "projectSlug": "data-integration",
+  "sowPath": "fixtures/projects/data-integration/sow.txt",
+  "cases": [
+    {
+      "id": "data-integration-01",
+      "requestText": "Can you confirm the nightly batch sync pulls customer records from the CRM into the shared analytics warehouse correctly?",
+      "goldLabel": "included",
+      "rationale": "Restates the core nightly sync deliverable verbatim."
+    },
+    {
+      "id": "data-integration-02",
+      "requestText": "We'd like the data quality dashboard to keep showing sync success and failure counts for the last 30 runs.",
+      "goldLabel": "included",
+      "rationale": "Restates the data quality dashboard deliverable verbatim."
+    },
+    {
+      "id": "data-integration-03",
+      "requestText": "Instead of a nightly job, we now want the CRM sync to stream changes into the warehouse in real time.",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Directly conflicts with the real-time/streaming sync exclusion.",
+      "relatedLabelSubstring": "Real-time"
+    },
+    {
+      "id": "data-integration-04",
+      "requestText": "Could the integration also write updated analytics segments back into the CRM so sales reps can see them?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Directly conflicts with the bidirectional-sync exclusion.",
+      "relatedLabelSubstring": "Bidirectional"
+    },
+    {
+      "id": "data-integration-05",
+      "requestText": "Can we add a Slack notification whenever a new product line is launched in the CRM?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Product-launch Slack notifications are a new capability with no overlap in the SOW."
+    },
+    {
+      "id": "data-integration-06",
+      "requestText": "The sync should finish in a reasonable amount of time even as record volume grows.",
+      "goldLabel": "ambiguous",
+      "rationale": "\"Reasonable\" is an undefined performance term with no linked definition in the baseline."
+    },
+    {
+      "id": "data-integration-07",
+      "requestText": "Please make sure the on-call rotation still gets an email alert whenever a sync run fails.",
+      "goldLabel": "included",
+      "rationale": "Restates the on-call failure-alert deliverable verbatim."
+    },
+    {
+      "id": "data-integration-08",
+      "requestText": "The data quality dashboard should use a basic, standard color scheme so it matches other internal tools.",
+      "goldLabel": "ambiguous",
+      "rationale": "\"Standard\" color scheme is undefined and unacceptance-testable as written."
+    },
+    {
+      "id": "data-integration-09",
+      "requestText": "Could we also get a monthly billing reconciliation report comparing CRM invoices to our finance system?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Billing reconciliation is a new capability with no overlap in the SOW."
+    },
+    {
+      "id": "data-integration-10",
+      "requestText": "Double check that customer records updated in the CRM show up in the warehouse with matching field values within a day.",
+      "goldLabel": "included",
+      "rationale": "This is the acceptance test for the core sync deliverable, phrased as a status check rather than a restatement of the deliverable itself."
+    }
+  ]
+}

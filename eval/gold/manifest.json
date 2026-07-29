@@ -1,0 +1,9 @@
+{
+  "projects": [
+    "marketing-site",
+    "data-integration",
+    "internal-ops-tool",
+    "mobile-app",
+    "analytics-rollout"
+  ]
+}

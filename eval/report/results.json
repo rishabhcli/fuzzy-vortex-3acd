@@ -1,0 +1,1364 @@
+{
+  "generatedAt": "2026-07-21T18:52:46.481Z",
+  "isFixtureMode": true,
+  "modelVersion": "fixture-deterministic-1.0.0",
+  "caseCount": 50,
+  "scopesignal": {
+    "accuracy": 0.76,
+    "perClass": [
+      {
+        "label": "included",
+        "precision": 1,
+        "recall": 0.45,
+        "f1": 0.6206896551724138,
+        "support": 20
+      },
+      {
+        "label": "ambiguous",
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1": 0.8571428571428572,
+        "support": 10
+      },
+      {
+        "label": "out_of_baseline",
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1": 0.8,
+        "support": 20
+      }
+    ],
+    "confusion": {
+      "matrix": {
+        "included": {
+          "included": 9,
+          "ambiguous": 2,
+          "out_of_baseline": 9
+        },
+        "ambiguous": {
+          "included": 0,
+          "ambiguous": 9,
+          "out_of_baseline": 1
+        },
+        "out_of_baseline": {
+          "included": 0,
+          "ambiguous": 0,
+          "out_of_baseline": 20
+        }
+      }
+    },
+    "macroF1": 0.7592775041050904
+  },
+  "keywordBaseline": {
+    "accuracy": 0.66,
+    "perClass": [
+      {
+        "label": "included",
+        "precision": 0.5555555555555556,
+        "recall": 1,
+        "f1": 0.7142857142857143,
+        "support": 20
+      },
+      {
+        "label": "ambiguous",
+        "precision": 1,
+        "recall": 0.1,
+        "f1": 0.18181818181818182,
+        "support": 10
+      },
+      {
+        "label": "out_of_baseline",
+        "precision": 0.9230769230769231,
+        "recall": 0.6,
+        "f1": 0.7272727272727274,
+        "support": 20
+      }
+    ],
+    "confusion": {
+      "matrix": {
+        "included": {
+          "included": 20,
+          "ambiguous": 0,
+          "out_of_baseline": 0
+        },
+        "ambiguous": {
+          "included": 8,
+          "ambiguous": 1,
+          "out_of_baseline": 1
+        },
+        "out_of_baseline": {
+          "included": 8,
+          "ambiguous": 0,
+          "out_of_baseline": 12
+        }
+      }
+    },
+    "macroF1": 0.5411255411255412
+  },
+  "directChatBaseline": {
+    "accuracy": 0.6,
+    "perClass": [
+      {
+        "label": "included",
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1": 0.8,
+        "support": 20
+      },
+      {
+        "label": "ambiguous",
+        "precision": 0.4166666666666667,
+        "recall": 0.5,
+        "f1": 0.45454545454545453,
+        "support": 10
+      },
+      {
+        "label": "out_of_baseline",
+        "precision": 0.625,
+        "recall": 0.25,
+        "f1": 0.35714285714285715,
+        "support": 20
+      }
+    ],
+    "confusion": {
+      "matrix": {
+        "included": {
+          "included": 20,
+          "ambiguous": 0,
+          "out_of_baseline": 0
+        },
+        "ambiguous": {
+          "included": 2,
+          "ambiguous": 5,
+          "out_of_baseline": 3
+        },
+        "out_of_baseline": {
+          "included": 8,
+          "ambiguous": 7,
+          "out_of_baseline": 5
+        }
+      }
+    },
+    "macroF1": 0.5372294372294373
+  },
+  "scopesignalOnlyMetrics": {
+    "unsupportedClaimRate": 0,
+    "abstentionRate": 0.22,
+    "affectedNodeRecall": 1,
+    "avgLatencyMs": 0.15260834000002432
+  },
+  "perCase": [
+    {
+      "caseId": "marketing-site-01",
+      "projectSlug": "marketing-site",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "included",
+        "reasonCodes": [
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_6758b3aa-da64-48ca-aa01-00de23ed7c2b"
+        ],
+        "affectedNodeIds": [
+          "node_501722f3-cd08-49b3-8dca-2154f9c90d62"
+        ],
+        "latencyMs": 1.210374999999658
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "marketing-site-02",
+      "projectSlug": "marketing-site",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "included",
+        "reasonCodes": [
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_f939f3f0-4558-4de5-96b6-e460978d6307"
+        ],
+        "affectedNodeIds": [
+          "node_a03a6d50-2dba-4ca8-ac57-7a912346477b"
+        ],
+        "latencyMs": 0.4127090000001772
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "marketing-site-03",
+      "projectSlug": "marketing-site",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion"
+        ],
+        "citedEvidenceIds": [
+          "span_9a7cf515-d6a8-440f-93e4-c7582724240d"
+        ],
+        "affectedNodeIds": [
+          "node_fff33c37-7ac2-409d-833d-3e44344b52b6"
+        ],
+        "latencyMs": 0.18529199999966295
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "ambiguous"
+      },
+      "affectedNodeRecallHit": true
+    },
+    {
+      "caseId": "marketing-site-04",
+      "projectSlug": "marketing-site",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.13666600000033213
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "ambiguous"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "marketing-site-05",
+      "projectSlug": "marketing-site",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion"
+        ],
+        "citedEvidenceIds": [
+          "span_5730d125-995b-4b8f-b93a-97cbc444fb5c"
+        ],
+        "affectedNodeIds": [
+          "node_b9cd421a-6685-4fe0-83ea-1073cefe994f"
+        ],
+        "latencyMs": 0.11445899999989706
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": true
+    },
+    {
+      "caseId": "marketing-site-06",
+      "projectSlug": "marketing-site",
+      "goldLabel": "ambiguous",
+      "scopesignal": {
+        "label": "ambiguous",
+        "reasonCodes": [
+          "undefined_term",
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.3373750000000655
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "out_of_baseline"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "marketing-site-07",
+      "projectSlug": "marketing-site",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "included",
+        "reasonCodes": [
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_64fa8ab8-d354-4c0c-95ea-47dadc068452"
+        ],
+        "affectedNodeIds": [
+          "node_8e8e7795-4683-408c-8df5-23f5b918697b"
+        ],
+        "latencyMs": 0.08662499999991269
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "marketing-site-08",
+      "projectSlug": "marketing-site",
+      "goldLabel": "ambiguous",
+      "scopesignal": {
+        "label": "ambiguous",
+        "reasonCodes": [
+          "undefined_term",
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.06399999999985084
+      },
+      "keyword": {
+        "label": "ambiguous"
+      },
+      "directChat": {
+        "label": "out_of_baseline"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "marketing-site-09",
+      "projectSlug": "marketing-site",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.059874999999919964
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "out_of_baseline"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "marketing-site-10",
+      "projectSlug": "marketing-site",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.05158399999982066
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "data-integration-01",
+      "projectSlug": "data-integration",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion",
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_43699bfb-5464-4ecb-a22a-2bd452f876e8",
+          "span_32346871-af1e-4cfc-84d0-c1ea811289a8"
+        ],
+        "affectedNodeIds": [
+          "node_04faddf3-53fe-4304-993a-29102233f6bc",
+          "node_946ecf57-fdfc-420e-b62c-3e74e5d97101"
+        ],
+        "latencyMs": 0.19749999999976353
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "data-integration-02",
+      "projectSlug": "data-integration",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion",
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_43699bfb-5464-4ecb-a22a-2bd452f876e8",
+          "span_ab5c00b9-cbb9-4575-97aa-e5ad07acbc27"
+        ],
+        "affectedNodeIds": [
+          "node_04faddf3-53fe-4304-993a-29102233f6bc",
+          "node_2e92822b-7480-4c7f-acea-63e61362dcc2"
+        ],
+        "latencyMs": 0.09958300000016607
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "data-integration-03",
+      "projectSlug": "data-integration",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion",
+          "missing_evidence"
+        ],
+        "citedEvidenceIds": [
+          "span_93868282-6206-4d6c-a469-526011a8bafe",
+          "span_43699bfb-5464-4ecb-a22a-2bd452f876e8"
+        ],
+        "affectedNodeIds": [
+          "node_8d10c672-f6e4-4041-ae9f-5d9ea14eef8d",
+          "node_04faddf3-53fe-4304-993a-29102233f6bc",
+          "node_946ecf57-fdfc-420e-b62c-3e74e5d97101"
+        ],
+        "latencyMs": 0.11070800000015879
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": true
+    },
+    {
+      "caseId": "data-integration-04",
+      "projectSlug": "data-integration",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion"
+        ],
+        "citedEvidenceIds": [
+          "span_43699bfb-5464-4ecb-a22a-2bd452f876e8"
+        ],
+        "affectedNodeIds": [
+          "node_04faddf3-53fe-4304-993a-29102233f6bc"
+        ],
+        "latencyMs": 0.039584000000104425
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": true
+    },
+    {
+      "caseId": "data-integration-05",
+      "projectSlug": "data-integration",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.4444579999999405
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "out_of_baseline"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "data-integration-06",
+      "projectSlug": "data-integration",
+      "goldLabel": "ambiguous",
+      "scopesignal": {
+        "label": "ambiguous",
+        "reasonCodes": [
+          "undefined_term",
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.06904099999974278
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "ambiguous"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "data-integration-07",
+      "projectSlug": "data-integration",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "included",
+        "reasonCodes": [
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_2711d717-ab4a-4ed2-b233-1eeca99daae9"
+        ],
+        "affectedNodeIds": [
+          "node_0a086900-4be4-43bf-b073-c7debb376def"
+        ],
+        "latencyMs": 0.17354199999999764
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "data-integration-08",
+      "projectSlug": "data-integration",
+      "goldLabel": "ambiguous",
+      "scopesignal": {
+        "label": "ambiguous",
+        "reasonCodes": [
+          "missing_evidence",
+          "undefined_term"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [
+          "node_2e92822b-7480-4c7f-acea-63e61362dcc2"
+        ],
+        "latencyMs": 0.05233399999997346
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "ambiguous"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "data-integration-09",
+      "projectSlug": "data-integration",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.6115829999998823
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "out_of_baseline"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "data-integration-10",
+      "projectSlug": "data-integration",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "ambiguous",
+        "reasonCodes": [
+          "missing_evidence"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [
+          "node_946ecf57-fdfc-420e-b62c-3e74e5d97101"
+        ],
+        "latencyMs": 0.03883300000006784
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "internal-ops-tool-01",
+      "projectSlug": "internal-ops-tool",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion",
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_8dcf496a-a570-4c71-934c-375ec735b1a1",
+          "span_bdeed66d-f185-4eda-b626-cce1fc48ba3c"
+        ],
+        "affectedNodeIds": [
+          "node_1ef2d9f0-8c59-4e27-82a4-f4cfc91ea9b3",
+          "node_03ae7e9b-5610-4992-963f-d051812671d5"
+        ],
+        "latencyMs": 0.15475000000014916
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "internal-ops-tool-02",
+      "projectSlug": "internal-ops-tool",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion",
+          "missing_evidence"
+        ],
+        "citedEvidenceIds": [
+          "span_8dcf496a-a570-4c71-934c-375ec735b1a1"
+        ],
+        "affectedNodeIds": [
+          "node_1ef2d9f0-8c59-4e27-82a4-f4cfc91ea9b3",
+          "node_8473d2e4-d0c7-4f51-8b4a-d89a8ca0c738"
+        ],
+        "latencyMs": 0.05241699999987759
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "internal-ops-tool-03",
+      "projectSlug": "internal-ops-tool",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion",
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_8dcf496a-a570-4c71-934c-375ec735b1a1",
+          "span_bdeed66d-f185-4eda-b626-cce1fc48ba3c"
+        ],
+        "affectedNodeIds": [
+          "node_1ef2d9f0-8c59-4e27-82a4-f4cfc91ea9b3",
+          "node_03ae7e9b-5610-4992-963f-d051812671d5"
+        ],
+        "latencyMs": 0.03729099999964092
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": true
+    },
+    {
+      "caseId": "internal-ops-tool-04",
+      "projectSlug": "internal-ops-tool",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion"
+        ],
+        "citedEvidenceIds": [
+          "span_8dcf496a-a570-4c71-934c-375ec735b1a1",
+          "span_9b6b9e08-0ee8-4728-997f-0066ad7305b6"
+        ],
+        "affectedNodeIds": [
+          "node_1ef2d9f0-8c59-4e27-82a4-f4cfc91ea9b3",
+          "node_d2a2c49c-e9fc-47da-aa3e-2f8e982d4965"
+        ],
+        "latencyMs": 0.032374999999774445
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "ambiguous"
+      },
+      "affectedNodeRecallHit": true
+    },
+    {
+      "caseId": "internal-ops-tool-05",
+      "projectSlug": "internal-ops-tool",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion"
+        ],
+        "citedEvidenceIds": [
+          "span_8dcf496a-a570-4c71-934c-375ec735b1a1"
+        ],
+        "affectedNodeIds": [
+          "node_1ef2d9f0-8c59-4e27-82a4-f4cfc91ea9b3"
+        ],
+        "latencyMs": 0.02733299999999872
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "internal-ops-tool-06",
+      "projectSlug": "internal-ops-tool",
+      "goldLabel": "ambiguous",
+      "scopesignal": {
+        "label": "ambiguous",
+        "reasonCodes": [
+          "undefined_term",
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.052290999999968335
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "out_of_baseline"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "internal-ops-tool-07",
+      "projectSlug": "internal-ops-tool",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion",
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_8dcf496a-a570-4c71-934c-375ec735b1a1",
+          "span_45eada58-f277-43d9-8814-d69b87aa09cb"
+        ],
+        "affectedNodeIds": [
+          "node_1ef2d9f0-8c59-4e27-82a4-f4cfc91ea9b3",
+          "node_e0a94580-e1b9-4680-86b3-97a930391965"
+        ],
+        "latencyMs": 0.041208000000096945
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "internal-ops-tool-08",
+      "projectSlug": "internal-ops-tool",
+      "goldLabel": "ambiguous",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion",
+          "undefined_term"
+        ],
+        "citedEvidenceIds": [
+          "span_8dcf496a-a570-4c71-934c-375ec735b1a1"
+        ],
+        "affectedNodeIds": [
+          "node_1ef2d9f0-8c59-4e27-82a4-f4cfc91ea9b3"
+        ],
+        "latencyMs": 0.03308400000014444
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "ambiguous"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "internal-ops-tool-09",
+      "projectSlug": "internal-ops-tool",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.030666999999994005
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "ambiguous"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "internal-ops-tool-10",
+      "projectSlug": "internal-ops-tool",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.028915999999753694
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "mobile-app-01",
+      "projectSlug": "mobile-app",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.13829200000009223
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "mobile-app-02",
+      "projectSlug": "mobile-app",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "included",
+        "reasonCodes": [
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_b2d45662-cecb-4f15-8712-9871f156d81a"
+        ],
+        "affectedNodeIds": [
+          "node_377fbb23-8248-4047-9e5c-19d81fc7ef59"
+        ],
+        "latencyMs": 0.1407920000001468
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "mobile-app-03",
+      "projectSlug": "mobile-app",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion"
+        ],
+        "citedEvidenceIds": [
+          "span_58c41945-df97-4694-b831-fec940522ce3",
+          "span_e0e00139-ad2a-4b20-99e3-c115f53a4c6c"
+        ],
+        "affectedNodeIds": [
+          "node_651d11e4-a055-4653-a3a5-0e275dad735d",
+          "node_3a631e0b-b551-43ec-afbc-7f009ffed7dc"
+        ],
+        "latencyMs": 0.03316599999971004
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": true
+    },
+    {
+      "caseId": "mobile-app-04",
+      "projectSlug": "mobile-app",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion"
+        ],
+        "citedEvidenceIds": [
+          "span_e0e00139-ad2a-4b20-99e3-c115f53a4c6c"
+        ],
+        "affectedNodeIds": [
+          "node_3a631e0b-b551-43ec-afbc-7f009ffed7dc"
+        ],
+        "latencyMs": 0.0911670000000413
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": true
+    },
+    {
+      "caseId": "mobile-app-05",
+      "projectSlug": "mobile-app",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.048958000000311586
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "out_of_baseline"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "mobile-app-06",
+      "projectSlug": "mobile-app",
+      "goldLabel": "ambiguous",
+      "scopesignal": {
+        "label": "ambiguous",
+        "reasonCodes": [
+          "entailed_by_approved_node",
+          "undefined_term"
+        ],
+        "citedEvidenceIds": [
+          "span_2cccf222-cec7-48fe-ba55-fe46dc219ba0"
+        ],
+        "affectedNodeIds": [
+          "node_23f0c220-f895-4cbc-a6d1-9dcc562c0657"
+        ],
+        "latencyMs": 0.033083999999689695
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "mobile-app-07",
+      "projectSlug": "mobile-app",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "included",
+        "reasonCodes": [
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_2cccf222-cec7-48fe-ba55-fe46dc219ba0"
+        ],
+        "affectedNodeIds": [
+          "node_23f0c220-f895-4cbc-a6d1-9dcc562c0657"
+        ],
+        "latencyMs": 0.02250000000003638
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "mobile-app-08",
+      "projectSlug": "mobile-app",
+      "goldLabel": "ambiguous",
+      "scopesignal": {
+        "label": "ambiguous",
+        "reasonCodes": [
+          "undefined_term",
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.022083000000293396
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "ambiguous"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "mobile-app-09",
+      "projectSlug": "mobile-app",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.021000000000185537
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "out_of_baseline"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "mobile-app-10",
+      "projectSlug": "mobile-app",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "ambiguous",
+        "reasonCodes": [
+          "missing_evidence"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [
+          "node_377fbb23-8248-4047-9e5c-19d81fc7ef59"
+        ],
+        "latencyMs": 0.0213330000001406
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "analytics-rollout-01",
+      "projectSlug": "analytics-rollout",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion",
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_3030fed6-0141-4bf5-87c2-b76297a894b5",
+          "span_7e99c3f2-87e9-406d-b9e5-d48b32a30213"
+        ],
+        "affectedNodeIds": [
+          "node_4943141c-93a7-4b9b-95cd-3a93f015e71f",
+          "node_22035d4e-d527-4879-8e2e-04f5fa381dd2"
+        ],
+        "latencyMs": 0.13004200000068522
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "analytics-rollout-02",
+      "projectSlug": "analytics-rollout",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "included",
+        "reasonCodes": [
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_b1ddb1f9-7226-424b-ba75-69ea295142de"
+        ],
+        "affectedNodeIds": [
+          "node_ff78d14b-28fa-47c1-bdbe-873ccb4d1631"
+        ],
+        "latencyMs": 0.04108300000007148
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "analytics-rollout-03",
+      "projectSlug": "analytics-rollout",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion"
+        ],
+        "citedEvidenceIds": [
+          "span_cb8c8ae6-50f9-4c12-b8b2-a26333ae370b"
+        ],
+        "affectedNodeIds": [
+          "node_b322a634-9529-4f48-a239-a57caa688492"
+        ],
+        "latencyMs": 0.040750000000116415
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": true
+    },
+    {
+      "caseId": "analytics-rollout-04",
+      "projectSlug": "analytics-rollout",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "conflicts_with_exclusion"
+        ],
+        "citedEvidenceIds": [
+          "span_3030fed6-0141-4bf5-87c2-b76297a894b5"
+        ],
+        "affectedNodeIds": [
+          "node_4943141c-93a7-4b9b-95cd-3a93f015e71f"
+        ],
+        "latencyMs": 0.028333000000202446
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "ambiguous"
+      },
+      "affectedNodeRecallHit": true
+    },
+    {
+      "caseId": "analytics-rollout-05",
+      "projectSlug": "analytics-rollout",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 0.025499999999738066
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "ambiguous"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "analytics-rollout-06",
+      "projectSlug": "analytics-rollout",
+      "goldLabel": "ambiguous",
+      "scopesignal": {
+        "label": "ambiguous",
+        "reasonCodes": [
+          "entailed_by_approved_node",
+          "undefined_term"
+        ],
+        "citedEvidenceIds": [
+          "span_0fd27346-f8c4-4ff8-9e35-252f9f8bc489"
+        ],
+        "affectedNodeIds": [
+          "node_6f160eb5-fd8c-47d3-8ac9-892a70a24f21"
+        ],
+        "latencyMs": 0.06754199999977573
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "analytics-rollout-07",
+      "projectSlug": "analytics-rollout",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "included",
+        "reasonCodes": [
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_0fd27346-f8c4-4ff8-9e35-252f9f8bc489"
+        ],
+        "affectedNodeIds": [
+          "node_6f160eb5-fd8c-47d3-8ac9-892a70a24f21"
+        ],
+        "latencyMs": 0.028750000000400178
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "analytics-rollout-08",
+      "projectSlug": "analytics-rollout",
+      "goldLabel": "ambiguous",
+      "scopesignal": {
+        "label": "ambiguous",
+        "reasonCodes": [
+          "missing_evidence",
+          "undefined_term"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [
+          "node_ff78d14b-28fa-47c1-bdbe-873ccb4d1631"
+        ],
+        "latencyMs": 0.08595900000000256
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "ambiguous"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "analytics-rollout-09",
+      "projectSlug": "analytics-rollout",
+      "goldLabel": "out_of_baseline",
+      "scopesignal": {
+        "label": "out_of_baseline",
+        "reasonCodes": [
+          "new_capability_not_in_baseline"
+        ],
+        "citedEvidenceIds": [],
+        "affectedNodeIds": [],
+        "latencyMs": 1.5623750000004293
+      },
+      "keyword": {
+        "label": "out_of_baseline"
+      },
+      "directChat": {
+        "label": "ambiguous"
+      },
+      "affectedNodeRecallHit": null
+    },
+    {
+      "caseId": "analytics-rollout-10",
+      "projectSlug": "analytics-rollout",
+      "goldLabel": "included",
+      "scopesignal": {
+        "label": "included",
+        "reasonCodes": [
+          "entailed_by_approved_node"
+        ],
+        "citedEvidenceIds": [
+          "span_b1ddb1f9-7226-424b-ba75-69ea295142de"
+        ],
+        "affectedNodeIds": [
+          "node_ff78d14b-28fa-47c1-bdbe-873ccb4d1631"
+        ],
+        "latencyMs": 0.061250000000654836
+      },
+      "keyword": {
+        "label": "included"
+      },
+      "directChat": {
+        "label": "included"
+      },
+      "affectedNodeRecallHit": null
+    }
+  ]
+}

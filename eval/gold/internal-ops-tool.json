@@ -1,0 +1,68 @@
+{
+  "projectSlug": "internal-ops-tool",
+  "sowPath": "fixtures/projects/internal-ops-tool/sow.txt",
+  "cases": [
+    {
+      "id": "internal-ops-tool-01",
+      "requestText": "Can operations staff still search by order ID and update shipment status in just a couple of clicks?",
+      "goldLabel": "included",
+      "rationale": "Restates the core shipment-status-tracking deliverable verbatim."
+    },
+    {
+      "id": "internal-ops-tool-02",
+      "requestText": "Make sure a user without the operations or manager role still can't edit a shipment record.",
+      "goldLabel": "included",
+      "rationale": "Restates the role-based access deliverable verbatim."
+    },
+    {
+      "id": "internal-ops-tool-03",
+      "requestText": "Our customers are asking to track their own shipment status by order ID on our public website.",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Directly conflicts with the customer-facing tracking exclusion.",
+      "relatedLabelSubstring": "Customer-facing"
+    },
+    {
+      "id": "internal-ops-tool-04",
+      "requestText": "Can we plug this into FedEx and UPS's APIs directly so shipment statuses update automatically from the carriers?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Directly conflicts with the third-party carrier API integration exclusion.",
+      "relatedLabelSubstring": "third-party carrier"
+    },
+    {
+      "id": "internal-ops-tool-05",
+      "requestText": "Could operations staff also log customer complaint tickets tied to a shipment?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Complaint ticketing is a new capability with no overlap in the SOW."
+    },
+    {
+      "id": "internal-ops-tool-06",
+      "requestText": "The tool should feel appropriate for a warehouse floor environment on shared tablets.",
+      "goldLabel": "ambiguous",
+      "rationale": "\"Appropriate\" is an undefined, unacceptance-testable requirement."
+    },
+    {
+      "id": "internal-ops-tool-07",
+      "requestText": "Please confirm finance still gets a daily CSV export of shipment status changes by 6am.",
+      "goldLabel": "included",
+      "rationale": "Restates the daily CSV export deliverable verbatim."
+    },
+    {
+      "id": "internal-ops-tool-08",
+      "requestText": "Shipment status updates should follow a basic, standard naming convention across the tool.",
+      "goldLabel": "ambiguous",
+      "rationale": "\"Standard naming convention\" is undefined and unacceptance-testable as written."
+    },
+    {
+      "id": "internal-ops-tool-09",
+      "requestText": "Can we add a feature for warehouse staff to print physical shipping labels directly from the tool?",
+      "goldLabel": "out_of_baseline",
+      "rationale": "Label printing is a new capability with no overlap in the SOW."
+    },
+    {
+      "id": "internal-ops-tool-10",
+      "requestText": "Confirm a user outside the operations or manager role gets a clear permission-denied message if they try to edit a record.",
+      "goldLabel": "included",
+      "rationale": "This is the acceptance test for the role-based access deliverable, phrased as a status check."
+    }
+  ]
+}

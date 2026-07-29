@@ -1,0 +1,24 @@
+name: fuzzy-vortex-3acd
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: fuzzy-vortex-3acd-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: scopesignal
+      POSTGRES_PASSWORD: scopesignal
+      POSTGRES_DB: scopesignal
+    ports:
+      - "127.0.0.1:15410:5432"
+    volumes:
+      - fuzzy-vortex-3acd-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U scopesignal -d scopesignal"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  fuzzy-vortex-3acd-db-data:
+    name: fuzzy-vortex-3acd-db-data
